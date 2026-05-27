@@ -38,9 +38,10 @@ public class Error
             .Title("fixing dependencys [green] how would you like your date[/]")
             .NotRequired()
             .InstructionsText("[grey](Press [blue]<space>[/] to toggle, [green]<enter>[/] to confirm)[/]")
-            .AddChoices("zimtschnecke ^^", "joint c:", "kochen :p", "kuscheln :3", "schlafen :c", "spazieren ^^", "schloss anschauen o.O", 
+            .AddChoices("zimtschnecke ^^", "joint c:", "kochen :p", "kuscheln :3", "picknick", "spazieren ^^", "schloss anschauen o.O", 
             "kissing each other >.<", "playing minecraft together :p", "show you everything i own :O","show me everything you own c:", "sleep overr ^^", "starring contest UwU"
-            ,"giggles :)", "feeling like 15 again ^^", "obsessed sein >.<", "none i hate you :c"
+            ,"giggles :)", "feeling like 15 again ^^", "obsessed sein >.<", "none i hate you :c", "baking cookies", "making cheesecake", "switch spielen", "kleine coffee date"
+            ,"saying how much we like each other 10.000 times", "tell me about your niche intereset", "dancing contest"
             ));
       
             if (Date.Count == 0)
