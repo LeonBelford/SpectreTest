@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SpectreTest")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+52c5e443a9a980ae02efbf664508cafe0479811b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+882a522496ec0a2eb91e91ced40ebfc2a5fc83af")]
 [assembly: System.Reflection.AssemblyProductAttribute("SpectreTest")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SpectreTest")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

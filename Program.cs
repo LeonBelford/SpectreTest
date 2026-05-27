@@ -6,7 +6,7 @@ public partial class Program
 {
     private static void Main(string[] args)
     {
-        Console.Clear();
+        AppUi.ClearAndDrawHeader();
     Loading loading = new Loading();
     Error error = new Error();
 

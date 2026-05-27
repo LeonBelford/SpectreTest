@@ -28,18 +28,19 @@ public class Error
         {
         Thread.Sleep(1500);
         });
-            Console.Clear();
-            
-            AnsiConsole.MarkupLine("[yellow]missing dependency found:[/] [Bold Red]'cute-date.78.1.02' | 'time-with-lui.4.3.1'[/]");
-       
+
+            AppUi.ClearAndDrawHeader();            
+            AnsiConsole.MarkupLine("[yellow]missing dependency found:[/] [Bold Red]'cute-date.78.1.02' | 'time-with-liu.4.3.1'[/]");
+            AnsiConsole.MarkupLine("[Bold Red]needing a cute date soon!!! [/]");
+
            var Date = AnsiConsole.Prompt(
            new MultiSelectionPrompt<string>()
-            .Title("fixxing dependencys [green] how would you like to fix it[/]")
+            .Title("fixing dependencys [green] how would you like your date[/]")
             .NotRequired()
             .InstructionsText("[grey](Press [blue]<space>[/] to toggle, [green]<enter>[/] to confirm)[/]")
             .AddChoices("zimtschnecke ^^", "joint c:", "kochen :p", "kuscheln :3", "schlafen :c", "spazieren ^^", "schloss anschauen o.O", 
             "kissing each other >.<", "playing minecraft together :p", "show you everything i own :O","show me everything you own c:", "sleep overr ^^", "starring contest UwU"
-            ,"giggles :)", "feeling like 15 again ^^", "obsessed sein >.<"
+            ,"giggles :)", "feeling like 15 again ^^", "obsessed sein >.<", "none i hate you :c"
             ));
       
             if (Date.Count == 0)
@@ -55,14 +56,11 @@ public class Error
                 AnsiConsole.MarkupLine($"wait... you wanna go on a date with me??");
                 Thread.Sleep(1500);
                  AnsiConsole.MarkupLine($"like me, me?");
-                Thread.Sleep(3000);
+                Thread.Sleep(2000);
                 Console.WriteLine();
                 AnsiConsole.MarkupLine($"Yaayyyy omgg yaay");
-                Thread.Sleep(1500);
-                AnsiConsole.MarkupLine($"im so happyyyyy im planning everything now, im so happyy yayy :3 >.<");
-                Console.WriteLine("\n\ndo ypu want to continue [press enter]");
-                Console.ReadLine();
-                Console.Clear();
+                Thread.Sleep(2000);
+            AppUi.ClearAndDrawHeader();            
 
                AnsiConsole.Status()
                 .Start("loading :3", ctx =>
@@ -74,8 +72,7 @@ public class Error
                 File.WriteAllText("date-log.txt", $"Date: {date} | DateIdeas: {string.Join(", ", Date)}");
                 Thread.Sleep(2000);
                 });
-                Console.Clear();
-
+        AppUi.ClearAndDrawHeader();
         AnsiConsole.MarkupLine($"[Green]yaaayyyyy ich freu miiich du süßmaussss hihihih <333[/]");
         Console.ReadLine();
 
